@@ -1,0 +1,2 @@
+# Stock Ticker Observer Pattern Demo Dependencies
+# Core dependencies for the demo
